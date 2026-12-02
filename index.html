@@ -1,548 +1,242 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kumar Vivek - Software Developer</title>
-    <link rel="stylesheet" href="style.css" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumar Vivek — Backend Engineer</title>
+<meta name="description" content="Portfolio of Kumar Vivek, backend engineer specialising in Java, Spring Boot, Kafka and GenAI systems.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0F1E}
+a{color:#F2B35E;text-decoration:none}
+a:hover{color:#FFD9A0;text-decoration:underline}
+.entry:hover{background:#101830}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(94,234,160,.6)}100%{box-shadow:0 0 0 12px rgba(94,234,160,0)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes swap{0%{opacity:0;transform:translateY(10px)}15%,85%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-10px)}}
+@keyframes swap2{0%{opacity:0;transform:translateY(10px)}15%,85%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-10px)}}
+.role2{display:inline-block;animation:swap2 2.4s ease-in-out}
+.in{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.spin{transform-origin:260px 260px;animation:spin 90s linear infinite}
+.tw{animation:twinkle 3s ease-in-out infinite}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#5EEAA0;animation:pulse 1.8s infinite;margin-right:10px}
+.mq{display:flex;width:max-content;animation:slide 38s linear infinite}
+.mq:hover{animation-play-state:paused}
+.role{display:inline-block;animation:swap 2.4s ease-in-out}
+.card{transition:transform .35s,border-color .35s,background .35s}
+.card:hover{transform:translateY(-8px);border-color:#F2B35E !important;background:#111A36 !important}
+.navl{position:relative;transition:color .2s}
+.navl:hover{color:#F2B35E !important;text-decoration:none}
+.chip{transition:all .2s}
+.chip:hover{border-color:#F2B35E;color:#F2B35E;transform:translateY(-2px)}
+.pill{transition:all .25s}
+.pill:hover{background:#F2B35E;color:#0A0F1E !important;text-decoration:none;transform:translateY(-3px)}
+html{scroll-behavior:smooth}
+@supports (animation-timeline:view()){.reveal{opacity:0;animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;opacity:1 !important;transition:none !important}}
+.chip{display:inline-block;border:1px solid #2F3B63;color:#B9C1DA;font-family:'JetBrains Mono',monospace;font-size:12px;padding:6px 12px;border-radius:999px;margin:0 8px 8px 0}
+</style>
+
 </head>
-
 <body>
-    <!-- Theme Toggle -->
-    <div class="theme-toggle">
-        <i class="fas fa-moon" id="theme-icon"></i>
-    </div>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo"><span class="logo-dot"></span> Kumar Vivek</div>
-            <div class="nav-menu">
-                <a href="#home" class="nav-link">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#skills" class="nav-link">Skills</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
+<div style="background:#0A0F1E;color:#E9E6DD;font-family:'Inter',system-ui,sans-serif;min-height:3900px;position:relative;overflow:hidden">
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <div class="hero-greeting">Hello, I'm</div>
-                    <h1 class="hero-title">Kumar Vivek</h1>
-                    <h2 class="hero-subtitle">Software Developer & Java Specialist</h2>
-                    <p class="hero-description">
-                        Passionate Java developer specializing in Spring Boot, Microservices, and scalable backend solutions. Currently working at Tata Consultancy Services, building high-performance applications with expertise in ATG (Oracle Commerce) and modern Java frameworks.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">
-                            <span>View My Work</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="#contact" class="btn btn-secondary">
-                            <span>Get In Touch</span>
-                            <i class="fas fa-comment"></i>
-                        </a>
-                    </div>
-                    <div class="hero-stats">
-                        <div class="stat-item">
-                            <div class="stat-number">500+</div>
-                            <div class="stat-label">Problems Solved</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number">2+</div>
-                            <div class="stat-label">Years Exp</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number">8.44</div>
-                            <div class="stat-label">CGPA</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="image-wrapper">
-                        <div class="floating-elements">
-                            <div class="floating-item" data-speed="2">
-                                <i class="fab fa-java"></i>
-                            </div>
-                            <div class="floating-item" data-speed="3">
-                                <i class="fas fa-leaf"></i>
-                            </div>
-                            <div class="floating-item" data-speed="1.5">
-                                <i class="fas fa-database"></i>
-                            </div>
-                            <div class="floating-item" data-speed="2.5">
-                                <i class="fas fa-cogs"></i>
-                            </div>
-                        </div>
-                        <div class="profile-container">
-                            <img src="img.png" alt="Kumar Vivek" class="profile-image" />
-                            <div class="profile-ring"></div>
-                            <div class="profile-ring-2"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="scroll-text">Scroll Down</div>
-            <div class="scroll-arrow">
-                <i class="fas fa-chevron-down"></i>
-            </div>
-        </div>
-    </section>
+<!-- nav -->
+<div style="position:sticky;top:0;z-index:10;background:rgba(10,15,30,0.86);backdrop-filter:blur(10px);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:18px 56px;border-bottom:1px solid #1B2547;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase">
+<span style="color:#F2B35E">Kumar Vivek</span>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<a class="navl" href="#path" style="color:#9AA3BD">Experience</a>
+<a class="navl" href="#work" style="color:#9AA3BD">Projects</a>
+<a class="navl" href="#toolkit" style="color:#9AA3BD">Skills</a>
+<a class="navl" href="#credentials" style="color:#9AA3BD">Education</a>
+<a class="navl" href="#signal" style="color:#9AA3BD">Contact</a>
+</div>
+<span style="color:#9AA3BD">Bengaluru, India</span>
+</div>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">Get to know me</span>
-                <h2 class="section-title">About Me</h2>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <div class="about-intro">
-                        <h3>
-                            I'm a dedicated Software Developer with expertise in Java and modern backend technologies.
-                        </h3>
-                        <p>
-                            Currently working at Tata Consultancy Services, I specialize in building scalable backend solutions using Java, Spring Boot, and Microservices architecture. My journey in tech started with a strong foundation in algorithms and data structures, having
-                            solved 500+ problems on coding platforms like LeetCode and CodeChef. I collaborate with agile teams to deliver high-performance applications and have successfully improved system performance and profitability through innovative
-                            implementations.
-                        </p>
-                    </div>
-                    <div class="about-details">
-                        <div class="detail-grid">
-                            <div class="detail-item">
-                                <strong>Email:</strong>
-                                <span>singhvivek2811@gmail.com</span>
-                            </div>
-                            <div class="detail-item">
-                                <strong>Phone:</strong>
-                                <span>+91 9351089241</span>
-                            </div>
-                            <div class="detail-item">
-                                <strong>Location:</strong>
-                                <span>Kolkata, West Bengal</span>
-                            </div>
-                            <div class="detail-item">
-                                <strong>Status:</strong>
-                                <span class="status-available">Open to opportunities</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="about-actions">
-                        <a href="Kumar_Vivek_Resume.pdf" class="btn btn-outline" download>
-                            <i class="fas fa-download"></i> Download Resume
-                        </a>
-                        <div class="social-links">
-                            <a href="https://www.linkedin.com/in/vivek-kumar-067a61219?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" target="_blank">
-                                <i class="fab fa-linkedin"></i>
-                            </a>
-                            <a href="https://github.com/Vivek1728" class="social-link" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="mailto:singhvivek2811@gmail.com" class="social-link">
-                                <i class="fas fa-envelope"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-visual">
-                    <div class="experience-card">
-                        <div class="card-header">
-                            <h4>Education & Achievement</h4>
-                        </div>
-                        <div class="journey-timeline">
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <h5>Software Developer</h5>
-                                    <span class="timeline-date">Sep 2023 - Present</span>
-                                    <p>Working at TCS with Java, Spring Boot & Microservices</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <h5>B.Tech Graduate</h5>
-                                    <span class="timeline-date">2019 - 2023</span>
-                                    <p>NIT Jalandhar with 8.44 CGPA</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-dot"></div>
-                                <div class="timeline-content">
-                                    <h5>Scrum Master</h5>
-                                    <span class="timeline-date">Current</span>
-                                    <p>Facilitating sprint ceremonies and Agile practices</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- 00 hero -->
+<div style="position:relative;padding:96px 56px 88px;max-width:1248px;margin:0 auto">
+<svg aria-hidden="true" viewBox="0 0 520 520" style="position:absolute;right:0;top:40px;width:min(520px,60%);opacity:0.55;pointer-events:none">
+<g class="spin" fill="none" stroke="#2F3B63" stroke-width="1">
+<circle cx="260" cy="260" r="240"/><circle cx="260" cy="260" r="170" stroke-dasharray="3 6"/><circle cx="260" cy="260" r="100"/>
+<line x1="20" y1="260" x2="500" y2="260"/><line x1="260" y1="20" x2="260" y2="500"/>
+<line x1="90" y1="90" x2="430" y2="430" stroke-dasharray="2 5"/>
+</g>
+<g stroke="#F2B35E" stroke-width="1" fill="none" opacity="0.8">
+<polyline points="120,150 210,110 300,170 380,120 430,210"/>
+</g>
+<g fill="#F2B35E"><circle class="tw" cx="120" cy="150" r="3"/><circle class="tw" style="animation-delay:.6s" cx="210" cy="110" r="3"/><circle class="tw" style="animation-delay:1.2s" cx="300" cy="170" r="4"/><circle class="tw" style="animation-delay:1.8s" cx="380" cy="120" r="3"/><circle class="tw" style="animation-delay:2.4s" cx="430" cy="210" r="3"/></g>
+<g fill="#E9E6DD"><circle class="tw" cx="80" cy="330" r="1.5"/><circle class="tw" style="animation-delay:.9s" cx="150" cy="420" r="1.5"/><circle class="tw" style="animation-delay:1.5s" cx="350" cy="400" r="1.5"/><circle class="tw" style="animation-delay:2.1s" cx="450" cy="320" r="1.5"/><circle class="tw" style="animation-delay:.3s" cx="240" cy="460" r="1.5"/></g>
+</svg>
+<div style="position:relative">
+<div class="in" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#F2B35E;text-transform:uppercase">Backend Engineer</div>
+<h1 class="in" style="animation-delay:.15s;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(64px,10vw,132px);line-height:0.95;margin:28px 0 0;letter-spacing:-0.02em">Kumar<br><span style="color:#F2B35E">Vivek</span></h1>
+<div class="in" style="animation-delay:.35s;font-family:'JetBrains Mono',monospace;font-size:18px;color:#E9E6DD;margin-top:28px;min-height:28px">Specialising in <span id="role" class="role" style="color:#F2B35E">event-driven commerce platforms</span></div>
+<p class="in" style="animation-delay:.5s;font-family:'Instrument Serif',serif;font-size:clamp(24px,3vw,36px);line-height:1.25;max-width:700px;margin:24px 0 0;color:#E9E6DD">Backend engineer building scalable, event-driven e-commerce platforms and AI-enabled services.</p>
+<div class="in" style="animation-delay:.65s;margin-top:32px">
+<span class="chip">Backend Engineer</span><span class="chip">Java · Spring Boot</span><span class="chip">Kafka</span><span class="chip">GenAI &amp; RAG</span><span class="chip">Bengaluru, India</span>
+</div>
+<p style="max-width:640px;font-size:17px;line-height:1.7;color:#B9C1DA;margin:28px 0 0">Backend engineer with 3+ years of experience building scalable, event-driven e-commerce platforms with Java, Spring Boot, microservices, Apache Kafka and Docker. My services for wishlists, order lifecycle and catalog publishing have driven 20% higher sales, 10% higher profitability and 99% less manual work. I also built an AI-powered RAG system for searching inside video.</p>
+</div>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">My journey</span>
-                <h2 class="section-title">Professional Experience</h2>
-            </div>
-            <div class="experience-grid">
-                <div class="experience-card">
-                    <div class="company-logo">
-                        <i class="fas fa-building"></i>
-                    </div>
-                    <div class="experience-info">
-                        <h3>Software Developer</h3>
-                        <h4>Tata Consultancy Services</h4>
-                        <span class="duration">September 2023 - Present</span>
-                        <p>
-                            Collaborated within a 14-member agile team to deliver scalable backend solutions using Java, ATG (Oracle Commerce), and Spring Boot. Implemented pagination for Order Search page and developed custom scheduler resulting in 10% increase in profitability.
-                        </p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Java</span>
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">Microservices</span>
-                            <span class="tech-tag">ATG</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="experience-card">
-                    <div class="company-logo">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <div class="experience-info">
-                        <h3>Software Developer Intern</h3>
-                        <h4>Codejee</h4>
-                        <span class="duration">January 2023 - June 2023</span>
-                        <p>
-                            Contributed to web application development by designing responsive user interfaces. Debugged and resolved 20+ UI/UX issues, reducing customer-reported bugs by 30% across major browsers.
-                        </p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:64px;border-top:1px solid #1B2547;padding-top:32px">
+<div style="flex:1 1 160px"><div style="font-family:'Instrument Serif',serif;font-size:56px;color:#F2B35E;line-height:1"><span id="n1">3+</span></div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.1em;color:#9AA3BD;margin-top:8px;text-transform:uppercase">Years in backend</div></div>
+<div style="flex:1 1 160px"><div style="font-family:'Instrument Serif',serif;font-size:56px;color:#F2B35E;line-height:1"><span id="n2">20%</span></div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.1em;color:#9AA3BD;margin-top:8px;text-transform:uppercase">Sales lift · Wishlist</div></div>
+<div style="flex:1 1 160px"><div style="font-family:'Instrument Serif',serif;font-size:56px;color:#F2B35E;line-height:1"><span id="n3">99%</span></div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.1em;color:#9AA3BD;margin-top:8px;text-transform:uppercase">Less manual effort</div></div>
+<div style="flex:1 1 160px"><div style="font-family:'Instrument Serif',serif;font-size:56px;color:#F2B35E;line-height:1"><span id="n4">5.7%</span></div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.1em;color:#9AA3BD;margin-top:8px;text-transform:uppercase">Word error rate</div></div>
+</div>
+</div>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <!-- Projects Section -->
-        <section id="projects" class="projects">
-            <div class="container">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop&crop=center" alt="E-commerce Shopping Application" class="project-img">
-                            <div class="project-overlay">
-                                <div class="project-actions">
-                                    <a href="https://github.com/Vivek1728" class="project-btn" target="_blank">
-                                        <i class="fab fa-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3>Shopping Application</h3>
-                            <p>
-                                Full-stack e-commerce application with secure authentication, pagination, and role-specific APIs.
-                            </p>
-                            <div class="project-tech">
-                                <span class="tech-tag">Java</span>
-                                <span class="tech-tag">Spring Boot</span>
-                                <span class="tech-tag">PostgreSQL</span>
-                                <span class="tech-tag">JWT</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop&crop=center" alt="Sorting Algorithm Visualization" class="project-img">
-                            <div class="project-overlay">
-                                <div class="project-actions">
-                                    <a href="https://github.com/Vivek1728" class="project-btn" target="_blank">
-                                        <i class="fab fa-github"></i>
-                                    </a>
-                                    <a href="https://vivek1728.github.io/Sorting-Visualisser/" class="project-btn" target="_blank">
-                                        <i class="fas fa-external-link-alt"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3>Sorting Visualizer</h3>
-                            <p>
-                                Interactive web application that visualizes major sorting algorithms with beautiful animations.
-                            </p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML</span>
-                                <span class="tech-tag">CSS</span>
-                                <span class="tech-tag">JavaScript</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<!-- 01 path -->
+<div id="path" class="reveal" style="max-width:1248px;margin:0 auto;padding:88px 56px 40px;border-top:1px solid #1B2547">
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#F2B35E;text-transform:uppercase">Experience</div>
+<h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1.05;margin:20px 0 48px">Professional Experience</h2>
 
+<div class="entry" style="display:flex;flex-wrap:wrap;gap:24px 56px;padding:32px 20px;border-top:1px solid #1B2547">
+<div style="flex:0 0 200px;font-family:'JetBrains Mono',monospace;font-size:13px;color:#9AA3BD;line-height:1.7">Sep 2023 — Present<br>Bengaluru, Karnataka</div>
+<div style="flex:1 1 480px;min-width:0">
+<div style="font-family:'Instrument Serif',serif;font-size:32px;line-height:1.15">Software Developer — Backend</div>
+<div style="color:#F2B35E;margin-top:6px">Tata Consultancy Services</div>
+<ul style="margin:20px 0 0;padding-left:20px;color:#B9C1DA;line-height:1.7;font-size:16px">
+<li>Shipped production services for wishlist, order lifecycle and catalog publishing on an event-driven Kafka backbone.</li>
+<li>Exposed wishlist operations as MCP tools so LLM-powered assistants can act on them in natural language, with authentication preserved.</li>
+<li>Containerized Spring Boot microservices with Docker and applied layered architecture and design patterns for maintainability.</li>
+<li>Take part in rotating production support every fourth week: monitoring, troubleshooting and timely resolution.</li>
+</ul>
+</div>
+</div>
 
-        <!-- Skills Section -->
-        <section id="skills" class="skills">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-label">What I do</span>
-                    <h2 class="section-title">Skills & Expertise</h2>
-                </div>
-                <div class="skills-content">
-                    <div class="skills-categories">
-                        <div class="skill-category">
-                            <div class="category-header">
-                                <div class="category-icon">
-                                    <i class="fab fa-java"></i>
-                                </div>
-                                <h3>Programming Languages</h3>
-                            </div>
-                            <div class="skills-list">
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">Java</span>
-                                        <span class="skill-level">Expert</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="95"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">C++</span>
-                                        <span class="skill-level">Advanced</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="85"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">SQL</span>
-                                        <span class="skill-level">Advanced</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="88"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-category">
-                            <div class="category-header">
-                                <div class="category-icon">
-                                    <i class="fas fa-leaf"></i>
-                                </div>
-                                <h3>Backend Technologies</h3>
-                            </div>
-                            <div class="skills-list">
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">Spring Boot</span>
-                                        <span class="skill-level">Expert</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="92"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">Spring MVC</span>
-                                        <span class="skill-level">Advanced</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="85"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">PostgreSQL</span>
-                                        <span class="skill-level">Advanced</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="80"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">ATG (Oracle Commerce)</span>
-                                        <span class="skill-level">Intermediate</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="75"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill-category">
-                            <div class="category-header">
-                                <div class="category-icon">
-                                    <i class="fas fa-tools"></i>
-                                </div>
-                                <h3>Tools & Libraries</h3>
-                            </div>
-                            <div class="skills-list">
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">React.js</span>
-                                        <span class="skill-level">Intermediate</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="70"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">GitHub</span>
-                                        <span class="skill-level">Advanced</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="85"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-info">
-                                        <span class="skill-name">Postman</span>
-                                        <span class="skill-level">Advanced</span>
-                                    </div>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" data-progress="82"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<div class="entry" style="display:flex;flex-wrap:wrap;gap:24px 56px;padding:32px 20px;border-top:1px solid #1B2547;border-bottom:1px solid #1B2547">
+<div style="flex:0 0 200px;font-family:'JetBrains Mono',monospace;font-size:13px;color:#9AA3BD;line-height:1.7">Jan 2023 — Jun 2023<br>Gurugram, Haryana</div>
+<div style="flex:1 1 480px;min-width:0">
+<div style="font-family:'Instrument Serif',serif;font-size:32px;line-height:1.15">Software Developer Intern</div>
+<div style="color:#F2B35E;margin-top:6px">Codejee</div>
+<ul style="margin:20px 0 0;padding-left:20px;color:#B9C1DA;line-height:1.7;font-size:16px">
+<li>Built responsive web UIs with HTML, CSS and JavaScript.</li>
+<li>Resolved 20+ UI/UX issues across major browsers, cutting customer-reported bugs by 30%.</li>
+</ul>
+</div>
+</div>
+</div>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-label">Get in touch</span>
-                    <h2 class="section-title">Let's Work Together</h2>
-                </div>
-                <div class="contact-content">
-                    <div class="contact-info">
-                        <div class="contact-intro">
-                            <h3>Ready to collaborate on exciting projects?</h3>
-                            <p>
-                                I'm always interested in hearing about new opportunities and challenging projects. Whether you're a company looking to hire, or you have a project in mind, let's connect!
-                            </p>
-                        </div>
-                        <div class="contact-methods">
-                            <div class="contact-method">
-                                <div class="method-icon">
-                                    <i class="fas fa-envelope"></i>
-                                </div>
-                                <div class="method-info">
-                                    <h4>Email</h4>
-                                    <p>singhvivek2811@gmail.com</p>
-                                </div>
-                            </div>
-                            <div class="contact-method">
-                                <div class="method-icon">
-                                    <i class="fas fa-phone"></i>
-                                </div>
-                                <div class="method-info">
-                                    <h4>Phone</h4>
-                                    <p>+91 9351089241</p>
-                                </div>
-                            </div>
-                            <div class="contact-method">
-                                <div class="method-icon">
-                                    <i class="fas fa-map-marker-alt"></i>
-                                </div>
-                                <div class="method-info">
-                                    <h4>Location</h4>
-                                    <p>Kolkata, West Bengal</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="contact-form">
-                        <form>
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <input type="text" name="name" placeholder="Your Name" required />
-                                </div>
-                                <div class="form-group">
-                                    <input type="email" name="email" placeholder="Your Email" required />
-                                </div>
-                            </div>
-                            <div class="form-group">
-                                <input type="text" name="subject" placeholder="Subject" required />
-                            </div>
-                            <div class="form-group">
-                                <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-primary">
-                <span>Send Message</span>
-                <i class="fas fa-paper-plane"></i>
-              </button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
+<!-- 02 work -->
+<div id="work" class="reveal" style="max-width:1248px;margin:0 auto;padding:88px 56px 40px">
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#F2B35E;text-transform:uppercase">Projects</div>
+<h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1.05;margin:20px 0 48px">Selected Projects</h2>
 
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="container">
-                <div class="footer-content">
-                    <div class="footer-left">
-                        <div class="footer-logo">
-                            <span class="logo-dot"></span> Kumar Vivek
-                        </div>
-                        <p>Building scalable solutions, one line of code at a time.</p>
-                    </div>
-                    <div class="footer-right">
-                        <div class="footer-social">
-                            <a href="https://www.linkedin.com/in/vivek-kumar-067a61219?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" target="_blank">
-                                <i class="fab fa-linkedin"></i>
-                            </a>
-                            <a href="https://github.com/Vivek1728" class="social-link" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="mailto:singhvivek2811@gmail.com" class="social-link">
-                                <i class="fas fa-envelope"></i>
-                            </a>
-                        </div>
-                        <p>&copy; 2025 Kumar Vivek. All rights reserved.</p>
-                    </div>
-                </div>
-            </div>
-        </footer>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
 
-        <script src="script.js"></script>
+<div class="card" style="flex:1 1 520px;min-width:0;border:1px solid #1B2547;border-radius:4px;padding:32px;background:#0D1428">
+<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:12px;color:#9AA3BD;letter-spacing:0.1em"><span>PROJECT 01</span><span style="color:#F2B35E">+20% SALES</span></div>
+<h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:34px;margin:20px 0 12px;line-height:1.1">Wishlist Microservice &amp; Cart Integration</h3>
+<p style="color:#B9C1DA;line-height:1.7;margin:0 0 20px">RESTful CRUD APIs with duplicate-item validation and authentication-based access control, linked to the Cart service over Kafka so saved products move into the cart seamlessly. Exposed as MCP tools for LLM assistants.</p>
+<span class="chip">Java</span><span class="chip">Spring Data JPA</span><span class="chip">PostgreSQL</span><span class="chip">Kafka</span><span class="chip">MCP</span>
+</div>
+
+<div class="card" style="flex:1 1 520px;min-width:0;border:1px solid #1B2547;border-radius:4px;padding:32px;background:#0D1428">
+<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:12px;color:#9AA3BD;letter-spacing:0.1em"><span>PROJECT 02</span><span style="color:#F2B35E">−99% MANUAL WORK</span></div>
+<h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:34px;margin:20px 0 12px;line-height:1.1">Event-Driven Product Publishing</h3>
+<p style="color:#B9C1DA;line-height:1.7;margin:0 0 20px">An automated onboarding workflow that replaces manual category lookup, product mapping and site assignment. REST integrations resolve categories and site IDs; Kafka events publish product updates at scale.</p>
+<span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Kafka</span><span class="chip">REST</span>
+</div>
+
+<div class="card" style="flex:1 1 520px;min-width:0;border:1px solid #1B2547;border-radius:4px;padding:32px;background:#0D1428">
+<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:12px;color:#9AA3BD;letter-spacing:0.1em"><span>PROJECT 03</span><span style="color:#F2B35E">+10% PROFITABILITY</span></div>
+<h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:34px;margin:20px 0 12px;line-height:1.1">Order Lifecycle &amp; Notifications</h3>
+<p style="color:#B9C1DA;line-height:1.7;margin:0 0 20px">Tracks unpaid orders end to end: a payment reminder on day 14 and automatic cancellation on day 21, driven by scheduled background jobs and asynchronous Kafka notifications. Also added pagination to order search.</p>
+<span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Kafka</span><span class="chip">Schedulers</span>
+</div>
+
+<div class="card" style="flex:1 1 520px;min-width:0;border:1px solid #1B2547;border-radius:4px;padding:32px;background:#0D1428">
+<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:12px;color:#9AA3BD;letter-spacing:0.1em"><span>PROJECT 04</span><span style="color:#F2B35E">5.7% WER</span></div>
+<h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:34px;margin:20px 0 12px;line-height:1.1">Search in a Video — Semantic RAG</h3>
+<p style="color:#B9C1DA;line-height:1.7;margin:0 0 20px">An end-to-end retrieval-augmented pipeline for natural-language search and conversational Q&amp;A over long videos. Whisper transcribes, MiniLM embeds, and a fusion re-ranker blends transcript and visual-frame signals for ambiguous queries.</p>
+<span class="chip">Python</span><span class="chip">Whisper</span><span class="chip">all-MiniLM-L6-v2</span><span class="chip">Vector DB</span><span class="chip">LLMs</span>
+</div>
+
+</div>
+</div>
+
+<!-- 03 toolkit -->
+<div id="toolkit" class="reveal" style="max-width:1248px;margin:0 auto;padding:88px 56px 40px">
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#F2B35E;text-transform:uppercase">Skills</div>
+<h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1.05;margin:20px 0 48px">Technical Skills</h2>
+<div style="display:flex;flex-wrap:wrap;gap:32px 48px">
+<div style="flex:1 1 340px;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.12em;color:#9AA3BD;text-transform:uppercase;margin-bottom:14px">Languages</div><span class="chip">Java</span><span class="chip">Python</span><span class="chip">C++</span><span class="chip">SQL</span></div>
+<div style="flex:1 1 340px;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.12em;color:#9AA3BD;text-transform:uppercase;margin-bottom:14px">Backend</div><span class="chip">Spring Boot</span><span class="chip">Microservices</span><span class="chip">REST APIs</span><span class="chip">Event-Driven Systems</span></div>
+<div style="flex:1 1 340px;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.12em;color:#9AA3BD;text-transform:uppercase;margin-bottom:14px">Databases &amp; Messaging</div><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Vector Databases</span><span class="chip">Kafka</span><span class="chip">RabbitMQ</span></div>
+<div style="flex:1 1 340px;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.12em;color:#9AA3BD;text-transform:uppercase;margin-bottom:14px">DevOps &amp; Tools</div><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Postman</span></div>
+<div style="flex:1 1 340px;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.12em;color:#9AA3BD;text-transform:uppercase;margin-bottom:14px">Architecture</div><span class="chip">Distributed Systems</span><span class="chip">System Design</span><span class="chip">RAG</span><span class="chip">SOLID</span></div>
+<div style="flex:1 1 340px;min-width:0"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.12em;color:#9AA3BD;text-transform:uppercase;margin-bottom:14px">AI Systems &amp; Tools</div><span class="chip">GenAI</span><span class="chip">LLM Integrations</span><span class="chip">Embeddings</span><span class="chip">Tool Execution</span><span class="chip">MCP</span><span class="chip">Claude Code</span><span class="chip">GitHub Copilot</span></div>
+</div>
+</div>
+
+<!-- 04 credentials -->
+<div id="credentials" class="reveal" style="max-width:1248px;margin:0 auto;padding:88px 56px 40px">
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#F2B35E;text-transform:uppercase">Education & Certifications</div>
+<h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1.05;margin:20px 0 48px">Education &amp; Certifications</h2>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 360px;min-width:0;border-top:1px solid #2F3B63;padding-top:24px">
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9AA3BD;letter-spacing:0.1em">2019 — 2023</div>
+<div style="font-family:'Instrument Serif',serif;font-size:30px;margin-top:12px;line-height:1.15">B.Tech</div>
+<div style="color:#B9C1DA;margin-top:8px;line-height:1.6">National Institute of Technology, Jalandhar<br>CGPA 8.44 / 10</div>
+</div>
+<div style="flex:1 1 360px;min-width:0;border-top:1px solid #2F3B63;padding-top:24px">
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9AA3BD;letter-spacing:0.1em">CERTIFICATION</div>
+<div style="font-family:'Instrument Serif',serif;font-size:30px;margin-top:12px;line-height:1.15">GitHub Certified: Agentic AI Developer</div>
+<div style="margin-top:8px"><a href="https://drive.google.com/file/d/1ADu0JhdVbmR6XSUMPH9DeyeVtt2EZ6vt/view?usp=sharing">View certificate →</a></div>
+</div>
+<div style="flex:1 1 360px;min-width:0;border-top:1px solid #2F3B63;padding-top:24px">
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9AA3BD;letter-spacing:0.1em">CERTIFICATION</div>
+<div style="font-family:'Instrument Serif',serif;font-size:30px;margin-top:12px;line-height:1.15">Anthropic: Claude Certified Developer — Foundation</div>
+<div style="margin-top:8px"><a href="https://drive.google.com/file/d/1evGGn8qvi0a_AKyrDYl5yxNSNMbj4J54/view?usp=sharing">View certificate →</a></div>
+</div>
+</div>
+</div>
+
+<!-- 05 signal -->
+<div id="signal" class="reveal" style="max-width:1248px;margin:0 auto;padding:88px 56px 56px">
+<div style="border:1px solid #1B2547;border-radius:4px;padding:72px 40px;text-align:center;background:#0D1428;position:relative;overflow:hidden">
+<svg aria-hidden="true" viewBox="0 0 400 120" style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:min(420px,80%);opacity:0.5">
+<g fill="none" stroke="#2F3B63"><circle cx="200" cy="60" r="42"/><circle cx="200" cy="60" r="20" stroke-dasharray="2 4"/><line x1="40" y1="60" x2="360" y2="60"/></g>
+<g fill="#F2B35E"><circle cx="90" cy="60" r="3"/><circle cx="310" cy="60" r="3"/></g>
+</svg>
+<div style="position:relative">
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#F2B35E;text-transform:uppercase;margin-top:56px">Contact</div>
+<h2 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,6vw,76px);line-height:1.05;margin:24px 0 20px">Get in touch</h2>
+<p style="color:#B9C1DA;max-width:520px;margin:0 auto 32px;line-height:1.7">Available for backend, platform and applied AI engineering opportunities.</p>
+<a href="mailto:singhvivek2811@gmail.com" style="font-family:'Instrument Serif',serif;font-size:clamp(24px,3.4vw,40px)">singhvivek2811@gmail.com</a>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px;font-family:'JetBrains Mono',monospace;font-size:13px">
+<a class="pill" href="https://www.linkedin.com/in/vivek-kumar-067a61219/" style="border:1px solid #2F3B63;padding:12px 20px;border-radius:999px;min-height:20px">LinkedIn</a>
+<a class="pill" href="https://github.com/Vivek1728" style="border:1px solid #2F3B63;padding:12px 20px;border-radius:999px">GitHub</a>
+<a class="pill" href="tel:+919351089241" style="border:1px solid #2F3B63;padding:12px 20px;border-radius:999px">+91-9351089241</a>
+</div>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-top:40px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.1em;color:#9AA3BD;text-transform:uppercase">
+<span>© 2026 Kumar Vivek</span><span>Bengaluru, Karnataka</span>
+</div>
+</div>
+
+</div>
+
+<script>
+(function(){
+var roles=['event-driven commerce platforms','scalable Spring Boot microservices','RAG systems over video','tools LLMs can call via MCP'];
+var el=document.getElementById('role'),i=0;
+setInterval(function(){i=(i+1)%roles.length;el.textContent=roles[i];el.className=(i%2?'role2':'role');},2400);
+var t0=Date.now(),f=[['n1',3,'+',0],['n2',20,'%',0],['n3',99,'%',0],['n4',5.7,'%',1]];
+function step(){var t=Math.min(1,(Date.now()-t0)/1800),e=1-Math.pow(1-t,3);
+f.forEach(function(x){var v=x[1]*e;document.getElementById(x[0]).textContent=(x[3]?v.toFixed(1):Math.round(v))+x[2];});
+if(t<1)requestAnimationFrame(step);}
+step();
+})();
+</script>
 </body>
-
 </html>
